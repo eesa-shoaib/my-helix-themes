@@ -1,0 +1,188 @@
+# Graphite
+#
+# Grim, near-black charcoal surfaces with a deep earthy-royal palette.
+# Priority hierarchy:
+#   1. gold keywords, saffron functions, apricot strings, moss types,
+#      rust constants, chalk variables
+#   2. bronze parameters/members/escapes, stone punctuation/operators
+#   3. mist comments
+# No blues, teals, reds, or violets.
+#
+# config.toml:
+#   theme = "gilded_charcoal"
+#   [editor]
+#   color-modes = true
+#   cursorline = true
+#   popup-border = "all"
+
+# Syntax — tier 1: structural, highest emphasis
+"keyword" = "gold"
+"keyword.control" = { fg = "gold", modifiers = ["italic"] }
+"keyword.function" = "gold"
+"keyword.return" = "saffron"
+"keyword.operator" = "stone"
+"function" = "saffron"
+"function.builtin" = "saffron"
+"function.macro" = "saffron"
+"function.method" = "saffron"
+"type" = "moss"
+"type.builtin" = "moss"
+"type.enum.variant" = "rust"
+"type.parameter" = { fg = "moss", modifiers = ["italic"] }
+"constructor" = "moss"
+"constant" = "rust"
+"constant.builtin" = "rust"
+"constant.numeric" = "rust"
+"constant.numeric.integer" = "rust"
+"constant.numeric.float" = "rust"
+"constant.character" = "apricot"
+"constant.character.escape" = "bronze"
+"string" = "apricot"
+"string.regexp" = "rust"
+"string.special" = { fg = "apricot", modifiers = ["underlined"] }
+"string.escape" = "bronze"
+"variable" = "chalk"
+"variable.builtin" = "rust"
+"variable.other" = "chalk"
+"tag" = "moss"
+"namespace" = { fg = "moss", modifiers = ["italic"] }
+"special" = "gold"
+
+# Syntax — tier 2: supporting detail, moderate emphasis
+"variable.parameter" = { fg = "bronze", modifiers = ["italic"] }
+"variable.other.member" = "moss"
+"label" = "bronze"
+"attribute" = "gold"
+"punctuation" = "stone"
+"punctuation.bracket" = "stone"
+"punctuation.delimiter" = "stone"
+"punctuation.special" = "bronze"
+"operator" = "stone"
+
+# Syntax — tier 3: ambient, muted
+"comment" = { fg = "mist", modifiers = ["italic"] }
+"comment.doc" = { fg = "stone", modifiers = ["italic"] }
+
+# Markup
+"markup.heading.1" = { fg = "gold", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "moss", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "saffron", modifiers = ["bold"] }
+"markup.heading.4" = "cream"
+"markup.heading.5" = "rust"
+"markup.heading.6" = "bronze"
+"markup.list" = "bronze"
+"markup.list.unchecked" = "stone"
+"markup.list.checked" = "moss"
+"markup.bold" = { fg = "cream", modifiers = ["bold"] }
+"markup.italic" = { fg = "saffron", modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "saffron", modifiers = ["underlined"] }
+"markup.link.text" = "apricot"
+"markup.link.label" = "moss"
+"markup.raw" = "bronze"
+"markup.quote" = "mist"
+
+# Diff
+"diff.plus" = "moss"
+"diff.minus" = "rust"
+"diff.delta" = "saffron"
+
+# Surfaces
+"ui.background" = { fg = "chalk", bg = "coal" }
+"ui.background.separator" = { fg = "edge", bg = "coal" }
+"ui.gutter" = { bg = "coal" }
+"ui.gutter.selected" = { bg = "charcoal" }
+"ui.linenr" = { fg = "dim" }
+"ui.linenr.selected" = { fg = "gold", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "charcoal" }
+"ui.cursorline.secondary" = { bg = "slate" }
+
+# Selection keeps syntax colors readable underneath
+"ui.selection" = { bg = "surface" }
+"ui.selection.primary" = { bg = "surface" }
+
+"ui.cursor" = { fg = "coal", bg = "stone" }
+"ui.cursor.primary" = { fg = "coal", bg = "frost" }
+"ui.cursor.primary.normal" = { fg = "coal", bg = "frost" }
+"ui.cursor.primary.insert" = { fg = "coal", bg = "moss" }
+"ui.cursor.primary.select" = { fg = "coal", bg = "saffron" }
+"ui.cursor.match" = { fg = "gold", bg = "surface", modifiers = ["bold"] }
+
+# Statusline
+"ui.statusline" = { fg = "chalk", bg = "ash" }
+"ui.statusline.inactive" = { fg = "mist", bg = "charcoal" }
+"ui.statusline.separator" = { fg = "edge", bg = "ash" }
+"ui.statusline.normal" = { fg = "coal", bg = "gold", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "coal", bg = "moss", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "coal", bg = "saffron", modifiers = ["bold"] }
+
+# Popups, menus, splits
+"ui.popup" = { fg = "edge", bg = "slate" }
+"ui.popup.info" = { fg = "edge", bg = "slate" }
+"ui.window" = { fg = "edge" }
+"ui.help" = { fg = "chalk", bg = "slate" }
+"ui.menu" = { fg = "chalk", bg = "slate" }
+"ui.menu.selected" = { fg = "coal", bg = "gold", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "edge", bg = "ash" }
+
+"ui.bufferline" = { fg = "mist", bg = "coal" }
+"ui.bufferline.active" = { fg = "chalk", bg = "ash", modifiers = ["bold"], underline = { color = "gold", style = "line" } }
+"ui.bufferline.background" = { bg = "coal" }
+
+"ui.text" = "chalk"
+"ui.text.focus" = { fg = "frost", bg = "surface", modifiers = ["bold"] }
+"ui.text.inactive" = { fg = "mist" }
+"ui.text.info" = { fg = "chalk", bg = "slate" }
+"ui.text.directory" = { fg = "saffron" }
+"ui.highlight" = { bg = "surface" }
+
+"ui.picker.header" = { fg = "mist" }
+"ui.picker.header.column" = { fg = "mist" }
+"ui.picker.header.column.active" = { fg = "gold", modifiers = ["bold"] }
+
+"ui.virtual" = "dim"
+"ui.virtual.ruler" = { bg = "charcoal" }
+"ui.virtual.indent-guide" = "ash"
+"ui.virtual.whitespace" = "dim"
+"ui.virtual.inlay-hint" = { fg = "mist" }
+"ui.virtual.inlay-hint.parameter" = { fg = "bronze", modifiers = ["italic"] }
+"ui.virtual.inlay-hint.type" = { fg = "moss", modifiers = ["italic"] }
+"ui.virtual.jump-label" = { fg = "saffron", modifiers = ["bold"] }
+
+# Diagnostics
+"diagnostic.error" = { underline = { color = "rust", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "gold", style = "curl" } }
+"diagnostic.info" = { underline = { color = "saffron", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "moss", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+error = "rust"
+warning = "gold"
+info = "saffron"
+hint = "moss"
+
+[palette]
+# grim, near-black charcoal surfaces, darkest to lightest
+coal = "#0d0e0f"
+charcoal = "#121415"
+slate = "#171a1c"
+ash = "#1e2224"
+surface = "#282d31"
+edge = "#454d54"
+dim = "#343b41"
+
+# text
+chalk = "#cdc3aa"
+frost = "#dad1ba"
+stone = "#a19886"
+mist = "#857b6b"
+
+# deep earthy-royal palette, no blues, teals, reds, or violets
+gold = "#e8a33d"
+cream = "#ded4b8"
+apricot = "#f2c49b"
+saffron = "#de7b2f"
+rust = "#c97352"
+bronze = "#b58a55"
+moss = "#7eab6a"

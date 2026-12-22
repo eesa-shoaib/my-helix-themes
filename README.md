@@ -40,6 +40,10 @@ Custom themes for the [Helix](https://helix-editor.com/) editor. Tbh they are al
 
 ![es-miasmi-claude](screenshots/es-miasmi-claude.png)
 
+### `es-gilded-charcoal.toml`
+
+![es-gilded-charcoal](screenshots/es-gilded-charcoal.png)
+
 ## Tip
 
 To display borders around Helix popups, menus, and info boxes, and colored statusline mode badges, add these under `[editor]` in `~/.config/helix/config.toml`:
