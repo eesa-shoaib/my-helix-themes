@@ -1,0 +1,171 @@
+# Selva Oscura
+# The dark wood that opens Dante's Inferno, lit with Homer's sea
+# and the weirwoods of A Song of Ice and Fire.
+#
+# Green carries the structure (keywords, types, members, surfaces).
+# Sea blue, sand, ember and violet carry the contrast.
+#
+# config.toml:
+#   theme = "selva_oscura"
+#   [editor]
+#   color-modes = true
+#   cursorline = true
+#   popup-border = "all"
+
+# Syntax
+"keyword" = "laurel"
+"keyword.control" = { fg = "laurel", modifiers = ["italic"] }
+"keyword.operator" = "bronze"
+"function" = "aegean"
+"function.builtin" = "aegean"
+"function.macro" = "weirwood"
+"type" = "jade"
+"type.builtin" = "jade"
+"type.enum.variant" = "bronze"
+"constructor" = "jade"
+"constant" = "ember"
+"constant.builtin" = "ember"
+"constant.numeric" = "ember"
+"constant.character" = "sand"
+"constant.character.escape" = "bronze"
+"string" = "sand"
+"string.regexp" = "bronze"
+"string.special" = { fg = "sand", modifiers = ["underlined"] }
+"comment" = { fg = "lichen", modifiers = ["italic"] }
+"variable" = "parchment"
+"variable.parameter" = { fg = "asphodel", modifiers = ["italic"] }
+"variable.builtin" = "weirwood"
+"variable.other.member" = "olive"
+"label" = "bronze"
+"punctuation" = "stone"
+"punctuation.special" = "bronze"
+"operator" = "bronze"
+"tag" = "laurel"
+"namespace" = { fg = "jade", modifiers = ["italic"] }
+"special" = "asphodel"
+"attribute" = "asphodel"
+
+# Markup
+"markup.heading.1" = { fg = "laurel", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "jade", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "aegean", modifiers = ["bold"] }
+"markup.heading.4" = "sand"
+"markup.heading.5" = "bronze"
+"markup.heading.6" = "asphodel"
+"markup.list" = "bronze"
+"markup.list.unchecked" = "stone"
+"markup.list.checked" = "laurel"
+"markup.bold" = { fg = "ember", modifiers = ["bold"] }
+"markup.italic" = { fg = "asphodel", modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "aegean", modifiers = ["italic", "underlined"] }
+"markup.link.text" = "jade"
+"markup.link.label" = "aegean"
+"markup.raw" = "sand"
+"markup.quote" = { fg = "lichen", modifiers = ["italic"] }
+
+# Diff
+"diff.plus" = "laurel"
+"diff.minus" = "weirwood"
+"diff.delta" = "aegean"
+
+# Surfaces
+"ui.background" = { fg = "parchment", bg = "selva" }
+"ui.background.separator" = { fg = "border", bg = "selva" }
+"ui.gutter" = { bg = "selva" }
+"ui.gutter.selected" = { bg = "shade" }
+"ui.linenr" = { fg = "bark" }
+"ui.linenr.selected" = { fg = "bronze", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "shade" }
+
+# Selection keeps syntax colors, so selected code stays readable
+"ui.selection" = { bg = "canopy" }
+"ui.selection.primary" = { bg = "canopy" }
+
+"ui.cursor" = { fg = "selva", bg = "stone" }
+"ui.cursor.primary" = { fg = "selva", bg = "moonlight" }
+"ui.cursor.primary.normal" = { fg = "selva", bg = "moonlight" }
+"ui.cursor.primary.insert" = { fg = "selva", bg = "sand" }
+"ui.cursor.primary.select" = { fg = "selva", bg = "asphodel" }
+"ui.cursor.match" = { fg = "bronze", bg = "canopy", modifiers = ["bold"] }
+
+# Statusline
+"ui.statusline" = { fg = "parchment", bg = "thicket" }
+"ui.statusline.inactive" = { fg = "lichen", bg = "shade" }
+"ui.statusline.separator" = { fg = "border", bg = "thicket" }
+"ui.statusline.normal" = { fg = "selva", bg = "laurel", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "selva", bg = "sand", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "selva", bg = "asphodel", modifiers = ["bold"] }
+
+# Popups, menus, splits
+"ui.popup" = { fg = "border", bg = "grove" }
+"ui.popup.info" = { fg = "border", bg = "grove" }
+"ui.window" = { fg = "border" }
+"ui.help" = { fg = "parchment", bg = "grove" }
+"ui.menu" = { fg = "parchment", bg = "grove" }
+"ui.menu.selected" = { fg = "selva", bg = "laurel", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "border", bg = "thicket" }
+
+"ui.bufferline" = { fg = "lichen", bg = "selva" }
+"ui.bufferline.active" = { fg = "parchment", bg = "thicket", modifiers = ["bold"], underline = { color = "laurel", style = "line" } }
+"ui.bufferline.background" = { bg = "selva" }
+
+"ui.text" = "parchment"
+"ui.text.focus" = { fg = "moonlight", bg = "canopy", modifiers = ["bold"] }
+"ui.text.inactive" = { fg = "lichen" }
+"ui.text.info" = { fg = "parchment", bg = "grove" }
+"ui.text.directory" = { fg = "aegean" }
+"ui.highlight" = { bg = "canopy" }
+
+"ui.picker.header" = { fg = "lichen" }
+"ui.picker.header.column" = { fg = "lichen" }
+"ui.picker.header.column.active" = { fg = "laurel", modifiers = ["bold"] }
+
+"ui.virtual" = "bark"
+"ui.virtual.ruler" = { bg = "shade" }
+"ui.virtual.indent-guide" = "thicket"
+"ui.virtual.whitespace" = "bark"
+"ui.virtual.inlay-hint" = { fg = "lichen" }
+"ui.virtual.jump-label" = { fg = "ember", modifiers = ["bold"] }
+
+# Diagnostics
+"diagnostic.error" = { underline = { color = "weirwood", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "ember", style = "curl" } }
+"diagnostic.info" = { underline = { color = "aegean", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "jade", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+error = "weirwood"
+warning = "ember"
+info = "aegean"
+hint = "jade"
+
+[palette]
+# surfaces, darkest to lightest
+selva = "#0c110e"
+shade = "#131a16"
+grove = "#18211c"
+thicket = "#212e26"
+canopy = "#2a3d31"
+border = "#56695c"
+bark = "#4c5c51"
+
+# text
+parchment = "#cdcab2"
+moonlight = "#e4e6cf"
+stone = "#7f8c80"
+lichen = "#75897a"
+olive = "#a9c29b"
+
+# greens
+laurel = "#93ad5c"
+jade = "#60c0a2"
+
+# counterweights
+aegean = "#7ea6d0"
+sand = "#dab675"
+bronze = "#b39a62"
+ember = "#da8154"
+weirwood = "#d46a6a"
+asphodel = "#ad98c4"

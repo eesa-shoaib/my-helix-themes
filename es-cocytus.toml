@@ -1,0 +1,108 @@
+"keyword" = "steel"
+"keyword.control" = { fg = "steel", modifiers = ["italic"] }
+"keyword.operator" = "sleet"
+"function" = "aurora"
+"function.macro" = "steel"
+"type" = "violet"
+"constructor" = "violet"
+"type.enum.variant" = "ember"
+"constant" = "ember"
+"constant.character" = "tarn"
+"constant.character.escape" = "ember"
+"string" = "tarn"
+"string.regexp" = "ember"
+"comment" = { fg = "drift", modifiers = ["italic"] }
+"variable" = "snow"
+"variable.parameter" = { fg = "frostfire", modifiers = ["italic"] }
+"variable.builtin" = "blood"
+"variable.other.member" = "brass"
+"label" = "ember"
+"punctuation" = "sleet"
+"operator" = "sleet"
+"tag" = "steel"
+"namespace" = "violet"
+"special" = "ember"
+"attribute" = "frostfire"
+
+"markup.heading" = { fg = "glare", modifiers = ["bold"] }
+"markup.list" = "steel"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "steel", modifiers = ["underlined"] }
+"markup.link.text" = "tarn"
+"markup.raw" = "tarn"
+"markup.quote" = "drift"
+"diff.plus" = "tarn"
+"diff.minus" = "blood"
+"diff.delta" = "steel"
+
+"ui.background" = { fg = "snow", bg = "ice" }
+"ui.background.separator" = { fg = "rim" }
+"ui.gutter.selected" = { bg = "frost" }
+"ui.linenr" = "hoar"
+"ui.linenr.selected" = "snow"
+"ui.cursorline.primary" = { bg = "frost" }
+"ui.selection" = { bg = "melt" }
+"ui.cursor" = { fg = "ice", bg = "sleet" }
+"ui.cursor.primary" = { fg = "ice", bg = "glare" }
+"ui.cursor.primary.insert" = { fg = "ice", bg = "tarn" }
+"ui.cursor.primary.select" = { fg = "ice", bg = "ember" }
+"ui.cursor.match" = { bg = "melt", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "snow", bg = "shelf" }
+"ui.statusline.inactive" = { fg = "drift", bg = "frost" }
+"ui.statusline.normal" = { fg = "ice", bg = "steel" }
+"ui.statusline.insert" = { fg = "ice", bg = "tarn" }
+"ui.statusline.select" = { fg = "ice", bg = "ember" }
+
+"ui.popup" = { fg = "rim", bg = "floe" }
+"ui.window" = { fg = "rim" }
+"ui.help" = { fg = "snow", bg = "floe" }
+"ui.menu" = { fg = "snow", bg = "floe" }
+"ui.menu.selected" = { fg = "glare", bg = "melt" }
+"ui.menu.scroll" = { fg = "rim", bg = "shelf" }
+"ui.bufferline" = { fg = "drift", bg = "ice" }
+"ui.bufferline.active" = { fg = "glare", bg = "shelf" }
+"ui.text" = "snow"
+"ui.text.focus" = { fg = "glare", bg = "melt" }
+"ui.text.inactive" = "drift"
+"ui.text.directory" = "steel"
+"ui.highlight" = { bg = "melt" }
+"ui.virtual" = "hoar"
+"ui.virtual.ruler" = { bg = "frost" }
+"ui.virtual.indent-guide" = "shelf"
+"ui.virtual.inlay-hint" = "drift"
+"ui.virtual.jump-label" = { fg = "brass", modifiers = ["bold"] }
+
+"diagnostic.error" = { underline = { color = "blood", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "brass", style = "curl" } }
+"diagnostic.info" = { underline = { color = "steel", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "tarn", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+error = "blood"
+warning = "brass"
+info = "steel"
+hint = "tarn"
+
+[palette]
+ice = "#101317"
+frost = "#161a1f"
+floe = "#1b2027"
+shelf = "#242a33"
+melt = "#2d3541"
+rim = "#5c697a"
+hoar = "#4c5664"
+snow = "#c4ccd6"
+glare = "#dfe6ee"
+sleet = "#8390a1"
+drift = "#6f7c8e"
+steel = "#6a96c4"
+tarn = "#75b08b"
+ember = "#cd8961"
+blood = "#c4626d"
+brass = "#c7ae6e"
+aurora = "#67acb3"
+violet = "#8e84b7"
+frostfire = "#b5809a"

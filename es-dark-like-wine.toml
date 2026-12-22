@@ -1,0 +1,108 @@
+"keyword" = "rose"
+"keyword.control" = { fg = "rose", modifiers = ["italic"] }
+"keyword.operator" = "smoke"
+"function" = "sea"
+"function.macro" = "rose"
+"type" = "amber"
+"constructor" = "amber"
+"type.enum.variant" = "rust"
+"constant" = "rust"
+"constant.character" = "kelp"
+"constant.character.escape" = "rust"
+"string" = "kelp"
+"string.regexp" = "rust"
+"comment" = { fg = "dusk", modifiers = ["italic"] }
+"variable" = "linen"
+"variable.parameter" = { fg = "mauve", modifiers = ["italic"] }
+"variable.builtin" = "wine"
+"variable.other.member" = "surf"
+"label" = "rust"
+"punctuation" = "smoke"
+"operator" = "smoke"
+"tag" = "rose"
+"namespace" = "amber"
+"special" = "rust"
+"attribute" = "mauve"
+
+"markup.heading" = { fg = "salt", modifiers = ["bold"] }
+"markup.list" = "rose"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "sea", modifiers = ["underlined"] }
+"markup.link.text" = "kelp"
+"markup.raw" = "kelp"
+"markup.quote" = "dusk"
+"diff.plus" = "kelp"
+"diff.minus" = "wine"
+"diff.delta" = "sea"
+
+"ui.background" = { fg = "linen", bg = "abyss" }
+"ui.background.separator" = { fg = "rope" }
+"ui.gutter.selected" = { bg = "hull" }
+"ui.linenr" = "foam_dim"
+"ui.linenr.selected" = "linen"
+"ui.cursorline.primary" = { bg = "hull" }
+"ui.selection" = { bg = "tide" }
+"ui.cursor" = { fg = "abyss", bg = "smoke" }
+"ui.cursor.primary" = { fg = "abyss", bg = "salt" }
+"ui.cursor.primary.insert" = { fg = "abyss", bg = "kelp" }
+"ui.cursor.primary.select" = { fg = "abyss", bg = "sea" }
+"ui.cursor.match" = { bg = "tide", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "linen", bg = "mast" }
+"ui.statusline.inactive" = { fg = "dusk", bg = "hull" }
+"ui.statusline.normal" = { fg = "abyss", bg = "rose" }
+"ui.statusline.insert" = { fg = "abyss", bg = "kelp" }
+"ui.statusline.select" = { fg = "abyss", bg = "sea" }
+
+"ui.popup" = { fg = "rope", bg = "deck" }
+"ui.window" = { fg = "rope" }
+"ui.help" = { fg = "linen", bg = "deck" }
+"ui.menu" = { fg = "linen", bg = "deck" }
+"ui.menu.selected" = { fg = "salt", bg = "tide" }
+"ui.menu.scroll" = { fg = "rope", bg = "mast" }
+"ui.bufferline" = { fg = "dusk", bg = "abyss" }
+"ui.bufferline.active" = { fg = "salt", bg = "mast" }
+"ui.text" = "linen"
+"ui.text.focus" = { fg = "salt", bg = "tide" }
+"ui.text.inactive" = "dusk"
+"ui.text.directory" = "sea"
+"ui.highlight" = { bg = "tide" }
+"ui.virtual" = "foam_dim"
+"ui.virtual.ruler" = { bg = "hull" }
+"ui.virtual.indent-guide" = "mast"
+"ui.virtual.inlay-hint" = "dusk"
+"ui.virtual.jump-label" = { fg = "amber", modifiers = ["bold"] }
+
+"diagnostic.error" = { underline = { color = "wine", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "amber", style = "curl" } }
+"diagnostic.info" = { underline = { color = "sea", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "kelp", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+error = "wine"
+warning = "amber"
+info = "sea"
+hint = "kelp"
+
+[palette]
+abyss = "#131213"
+hull = "#19171a"
+deck = "#1e1c1f"
+mast = "#282529"
+tide = "#363138"
+rope = "#6d6370"
+foam_dim = "#524b55"
+linen = "#c7beb9"
+salt = "#dfd7d2"
+smoke = "#8d838b"
+dusk = "#7b7078"
+rose = "#b86a83"
+mauve = "#9179b3"
+sea = "#6795b6"
+kelp = "#76a56d"
+amber = "#c7a165"
+rust = "#c77f5f"
+wine = "#c45b62"
+surf = "#66a9a3"

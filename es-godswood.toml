@@ -1,0 +1,108 @@
+"keyword" = "moss"
+"keyword.control" = { fg = "moss", modifiers = ["italic"] }
+"keyword.operator" = "ash"
+"function" = "straw"
+"function.macro" = "moss"
+"type" = "sage"
+"constructor" = "sage"
+"type.enum.variant" = "clay"
+"constant" = "clay"
+"constant.character" = "fog"
+"constant.character.escape" = "clay"
+"string" = "fog"
+"string.regexp" = "clay"
+"comment" = { fg = "lichen", modifiers = ["italic"] }
+"variable" = "bone"
+"variable.parameter" = { fg = "heather", modifiers = ["italic"] }
+"variable.builtin" = "sap"
+"variable.other.member" = "blush"
+"label" = "clay"
+"punctuation" = "ash"
+"operator" = "ash"
+"tag" = "moss"
+"namespace" = "sage"
+"special" = "clay"
+"attribute" = "heather"
+
+"markup.heading" = { fg = "pale", modifiers = ["bold"] }
+"markup.list" = "moss"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "fog", modifiers = ["underlined"] }
+"markup.link.text" = "fog"
+"markup.raw" = "fog"
+"markup.quote" = "lichen"
+"diff.plus" = "sage"
+"diff.minus" = "sap"
+"diff.delta" = "fog"
+
+"ui.background" = { fg = "bone", bg = "night" }
+"ui.background.separator" = { fg = "bough" }
+"ui.gutter.selected" = { bg = "loam" }
+"ui.linenr" = "twig"
+"ui.linenr.selected" = "bone"
+"ui.cursorline.primary" = { bg = "loam" }
+"ui.selection" = { bg = "shadow" }
+"ui.cursor" = { fg = "night", bg = "ash" }
+"ui.cursor.primary" = { fg = "night", bg = "pale" }
+"ui.cursor.primary.insert" = { fg = "night", bg = "straw" }
+"ui.cursor.primary.select" = { fg = "night", bg = "heather" }
+"ui.cursor.match" = { bg = "shadow", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "bone", bg = "fern" }
+"ui.statusline.inactive" = { fg = "lichen", bg = "loam" }
+"ui.statusline.normal" = { fg = "night", bg = "moss" }
+"ui.statusline.insert" = { fg = "night", bg = "straw" }
+"ui.statusline.select" = { fg = "night", bg = "heather" }
+
+"ui.popup" = { fg = "bough", bg = "root" }
+"ui.window" = { fg = "bough" }
+"ui.help" = { fg = "bone", bg = "root" }
+"ui.menu" = { fg = "bone", bg = "root" }
+"ui.menu.selected" = { fg = "pale", bg = "shadow" }
+"ui.menu.scroll" = { fg = "bough", bg = "fern" }
+"ui.bufferline" = { fg = "lichen", bg = "night" }
+"ui.bufferline.active" = { fg = "pale", bg = "fern" }
+"ui.text" = "bone"
+"ui.text.focus" = { fg = "pale", bg = "shadow" }
+"ui.text.inactive" = "lichen"
+"ui.text.directory" = "fog"
+"ui.highlight" = { bg = "shadow" }
+"ui.virtual" = "twig"
+"ui.virtual.ruler" = { bg = "loam" }
+"ui.virtual.indent-guide" = "fern"
+"ui.virtual.inlay-hint" = "lichen"
+"ui.virtual.jump-label" = { fg = "clay", modifiers = ["bold"] }
+
+"diagnostic.error" = { underline = { color = "sap", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "clay", style = "curl" } }
+"diagnostic.info" = { underline = { color = "fog", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "sage", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+error = "sap"
+warning = "clay"
+info = "fog"
+hint = "sage"
+
+[palette]
+night = "#12150f"
+loam = "#181c14"
+root = "#1e2319"
+fern = "#272e21"
+shadow = "#323a2a"
+bough = "#616c55"
+twig = "#4f5844"
+bone = "#cbc6b0"
+pale = "#e0dbc6"
+ash = "#898d7b"
+lichen = "#768068"
+moss = "#8caa51"
+sage = "#60a681"
+fog = "#709ab3"
+straw = "#c4a760"
+clay = "#c57e4f"
+sap = "#bb5d5d"
+heather = "#9778aa"
+blush = "#bc8c7d"
