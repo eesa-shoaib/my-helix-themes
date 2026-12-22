@@ -20,6 +20,14 @@ Custom themes for the [Helix](https://helix-editor.com/) editor. Tbh they are al
 
 ![es-dragonstone](screenshots/es-dragonstone.png)
 
+### `es-miasmi-claude.toml`
+
+![es-miasmi-claude](screenshots/es-miasmi-claude.png)
+
+### `es-gilded-charcoal.toml`
+
+![es-gilded-charcoal](screenshots/es-gilded-charcoal.png)
+
 ### `es-cocytus.toml`
 
 ![es-cocytus](screenshots/es-cocytus.png)
@@ -35,14 +43,6 @@ Custom themes for the [Helix](https://helix-editor.com/) editor. Tbh they are al
 ### `es-selva-oscura.toml`
 
 ![es-selva-oscura](screenshots/es-selva-oscura.png)
-
-### `es-miasmi-claude.toml`
-
-![es-miasmi-claude](screenshots/es-miasmi-claude.png)
-
-### `es-gilded-charcoal.toml`
-
-![es-gilded-charcoal](screenshots/es-gilded-charcoal.png)
 
 ## Tip
 
