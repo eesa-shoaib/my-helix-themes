@@ -1,19 +1,48 @@
 # my-helix-themes
 
-Custom themes for the [Helix](https://helix-editor.com/) editor.
+Custom themes for the [Helix](https://helix-editor.com/) editor. Tbh they are all inspired by on theme or another :).
 
 ## Themes
 
-- **`es-miasma.toml`** — Transparent Miasma theme with elevated popup contrast.
-- **`es-miasma-bordered.toml`** — Miasma variant with borders and separators styled across popups, pickers, splits, bufferline, statusline, and gutter.
-- **`es-miasma-slate.toml`** — Transparent Miasma variant enriched with `es-dragonstone`'s dusty slate blue functions (`#7f9aa6`), teal-shifted strings (`#6f9c85`), lifted earthy accents, warmer layered greys, and full border/separator styling.
-- **`es-dragonglass.toml`** — Deeper obsidian-black theme (neutral `#0d0d0d` charcoal ramp) with Miasma-inspired ember/moss accents and full border/separator styling.
-- **`es-dragonstone.toml`** — Variant of `es-dragonglass` with dusty slate blue functions (`#7f9aa6`), teal-shifted strings (`#6f9c85`), and warmer layered greys for comments, punctuation, and line numbers.
-- **`es-cocytus.toml`** — Inferno's frozen lake: cold slate-ice surfaces, glacial blue/teal accents, and muted ember.
-- **`es-dark-like-wine.toml`** — Wine-dark sea at dusk: deep plum surfaces with dusty rose, storm-slate, kelp, and bronze tones.
-- **`es-godswood.toml`** — Old bark, moss, and bone: deep forest surfaces with weathered olive, sage, northern fog, and weirwood clay.
-- **`es-selva-oscura.toml`** — Dark forest Miasma-family theme.
-- **`es-miasmi-claude.toml`** — Alternate Miasma variant.
+### `es-miasma.toml`
+
+![es-miasma](es-miasma.png)
+
+### `es-miasma-bordered.toml`
+
+![es-miasma-bordered](es-miasma-bordered.png)
+
+### `es-miasma-slate.toml`
+
+![es-miasma-slate](es-miasma-slate.png)
+
+### `es-dragonglass.toml`
+
+![es-dragonglass](es-dragonglass.png)
+
+### `es-dragonstone.toml`
+
+![es-dragonstone](es-dragonstone.png)
+
+### `es-cocytus.toml`
+
+![es-cocytus](es-cocytus.png)
+
+### `es-dark-like-wine.toml`
+
+![es-dark-like-wine](es-dark-like-wine.png)
+
+### `es-godswood.toml`
+
+![es-godswood](es-godswood.png)
+
+### `es-selva-oscura.toml`
+
+![es-selva-oscura](es-selva-oscura.png)
+
+### `es-miasmi-claude.toml`
+
+![es-miasmi-claude](es-miasmi-claude.png)
 
 ## Tip
 
