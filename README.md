@@ -6,43 +6,39 @@ Custom themes for the [Helix](https://helix-editor.com/) editor. Tbh they are al
 
 ### `es-miasma.toml`
 
-![es-miasma](es-miasma.png)
-
-### `es-miasma-bordered.toml`
-
-![es-miasma-bordered](es-miasma-bordered.png)
+![es-miasma](screenshots/es-miasma.png)
 
 ### `es-miasma-slate.toml`
 
-![es-miasma-slate](es-miasma-slate.png)
+![es-miasma-slate](screenshots/es-miasma-slate.png)
 
 ### `es-dragonglass.toml`
 
-![es-dragonglass](es-dragonglass.png)
+![es-dragonglass](screenshots/es-dragonglass.png)
 
 ### `es-dragonstone.toml`
 
-![es-dragonstone](es-dragonstone.png)
+![es-dragonstone](screenshots/es-dragonstone.png)
 
 ### `es-cocytus.toml`
 
-![es-cocytus](es-cocytus.png)
+![es-cocytus](screenshots/es-cocytus.png)
 
 ### `es-dark-like-wine.toml`
 
-![es-dark-like-wine](es-dark-like-wine.png)
+![es-dark-like-wine](screenshots/es-dark-like-wine.png)
 
 ### `es-godswood.toml`
 
-![es-godswood](es-godswood.png)
+![es-godswood](screenshots/es-godswood.png)
 
 ### `es-selva-oscura.toml`
 
-![es-selva-oscura](es-selva-oscura.png)
+![es-selva-oscura](screenshots/es-selva-oscura.png)
 
 ### `es-miasmi-claude.toml`
 
-![es-miasmi-claude](es-miasmi-claude.png)
+![es-miasmi-claude](screenshots/es-miasmi-claude.png)
 
 ## Tip
 
